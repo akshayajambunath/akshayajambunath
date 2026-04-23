@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Akshaya 👋
 
-<!--
-**akshayajambunath/akshayajambunath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Finance student at the University of South Florida, pursuing a concentration in Financial Technology.
 
-Here are some ideas to get you started:
+## 🎓 Academic Interests
+- Finance (Valuation, Financial Modeling, Markets)
+- Financial Technology (FinTech)
+- Data Analytics for Business
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Career Interests
+- Investment Banking
+- Asset Management
+- Financial Analytics
+
+## 🛠️ Technical Skills
+- Python (pandas, data analysis)
+- Excel (financial modeling, data analysis)
+- Tableau (data visualization)
+- APIs (yfinance)
